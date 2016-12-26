@@ -1,5 +1,5 @@
 ## Description
-Use this shortcode  if you want to show a search function for publications in a post or a page.
+Use this shortcode, if you want to show a search function for publications in a post or a page.
 
 ## Parameters
 **user (optional)**
