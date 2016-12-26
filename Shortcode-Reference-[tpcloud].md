@@ -114,12 +114,15 @@ initials --> van der Vaart, Ludwig C
 A publication list with images:
 
 `[tpcloud image="left" image_size="60"]`
+
 A list with an other author name style:
 
 `[tpcloud author_name="last"]`
+
 A list of a single author (WordPress user-ID: 15) with some changes on the tag cloud:
 
 `[tpcloud user="15" maxsize="40" minsize="10" tag_limit="100"]`
+
 A list of publications with a custom sort order for publication types:
 
 `[tpcloud headline="2" sort_list="book, inbook, incollection, article, inproceedings, techreport, misc, presentation, mastersthesis, unpublished" pagination="0"]`
