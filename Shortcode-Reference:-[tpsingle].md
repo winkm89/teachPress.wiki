@@ -1,5 +1,5 @@
 ## Description
-Use this shortcode if you want to show a single publication in a post or page. You can choose the publication through their ID or BibTeX key.
+Use this shortcode, if you want to show a single publication in a post or page. You can choose the publication through their ID or BibTeX key.
 
 ## Parameters
 **id**
