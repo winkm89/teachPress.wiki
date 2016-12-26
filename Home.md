@@ -2,9 +2,9 @@ Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or h
 
 General features
 
-Powerful BibTeX compatible publication management
-Course management with modules for enrollments, assessments and documents
-XLS/CSV export for course lists
-BibTeX import/export for publications
-RSS feeds for publication lists
-Shortcodes for easy using in posts and pages
+* Powerful BibTeX compatible publication management
+* Course management with modules for enrollments, assessments and documents
+* XLS/CSV export for course lists
+* BibTeX import/export for publications
+* RSS feeds for publication lists
+* Shortcodes for easy using in posts and pages
