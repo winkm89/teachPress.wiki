@@ -8,3 +8,7 @@ Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or h
 * BibTeX import/export for publications
 * RSS feeds for publication lists
 * Shortcodes for easy using in posts and pages
+
+## Documentation
+### Shortcodes
+* [[tpcloud]](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference-%5Btpcloud%5D)
