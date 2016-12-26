@@ -1,5 +1,5 @@
 ## Description
-If you want to show parts of a post only for registered course participants, which are logged in.
+Displays parts of a post only for registered course participants, which are logged in.
 
 ## Parameters
 **id**
