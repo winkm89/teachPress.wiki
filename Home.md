@@ -5,11 +5,13 @@ Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or h
 * [Supported Publication Types](https://github.com/winkm89/teachPress/wiki/Supported-Publication-Types)
 
 ## Shortcodes
+teachPress brings you some powerful shortcodes, which you can use in posts and pages. If you don’t know, how you can use shortcodes in WordPress, so please [read this article before](http://codex.wordpress.org/Shortcode).
 ### For publications
 * [tpabstract](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpabstract%5D)
 * [tpbibtex](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpbibtex%5D)
 * [tpcloud](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference-%5Btpcloud%5D)
 * [tplinks](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btplinks%5D)
+* [tplist](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btplist%5D)
 * [tpsearch](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpsearch%5D)
 * [tpsingle](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpsingle%5D)
 
