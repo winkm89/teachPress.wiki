@@ -1,9 +1,7 @@
-# [tpcloud]
-
-### Description
+## Description
 Use this shortcode, if you want to show an interactive list of publications with filters and a tag cloud in a post or page.
 
-### Parameters
+## Parameters
 **user (optional)**
 > (integer) The IDs of the authors their publications you want to show (separated by comma).
 
@@ -112,7 +110,7 @@ initials --> van der Vaart, Ludwig C
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
-### Examples
+## Examples
 A publication list with images:
 
 `[tpcloud image="left" image_size="60"]`
@@ -126,7 +124,7 @@ A list of publications with a custom sort order for publication types:
 
 `[tpcloud headline="2" sort_list="book, inbook, incollection, article, inproceedings, techreport, misc, presentation, mastersthesis, unpublished" pagination="0"]`
 
-### Changelog
+## Changelog
 * Since: 2.0.0
 * 2.0.11: Parameter author_names added
 * 2.0.12: Parameter editor_names added
