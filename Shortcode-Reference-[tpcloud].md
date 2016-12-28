@@ -128,10 +128,10 @@ initials --> van der Vaart, Ludwig C
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
 **show_altmetric_donut (optional)** `new since 6.0.0`
-> (integer) Define if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is not available by default.
+> (integer) Define if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
 
 **show_altmetric_entry (optional)** `new since 6.0.0`
-> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is not available by default.
+> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
 
 ## Examples
 A publication list with images:
