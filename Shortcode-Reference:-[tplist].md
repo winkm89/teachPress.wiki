@@ -1,5 +1,5 @@
 ## Description
-Use this shortcode, ff you want to show a static list of publications without filters or a tag cloud in a post or page.
+Use this shortcode if you want to show a static list of publications without filters or a tag cloud in a post or page.
 
 ## Parameters
 **user (optional)**
