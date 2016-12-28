@@ -1,5 +1,5 @@
 ## Description
-Use this shortcode, if you want to show an interactive list of publications with filters and a tag cloud in a post or page.
+Use this shortcode if you want to show an interactive list of publications with filters and a tag cloud in a post or page.
 
 ## Parameters
 **user (optional)**
@@ -88,7 +88,7 @@ initials --> van der Vaart, Ludwig C
 
 **style (optional)**
 > (string) Define the style of your publication list. The possible styles are:
-> * none (default): 4-line-style
+> * none (default)
 > * numbered: Numbered publication list, number is ascending
 > * numbered_desc: Numbered publication list, number is descending
 
