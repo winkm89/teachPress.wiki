@@ -11,6 +11,9 @@ Use this shortcode, if you want to show an interactive list of publications with
 **author (optional)**
 > (string)  If you want to display only publications of one or more authors, so set here the IDs of the authors (separated by comma).
 
+**year (optional)** `new since 6.0.0`
+> (string) One or more years for publications you want to show (separated by comma).
+
 **exclude (optional)**
 > (integer) One or more IDs of publications (separate by comma) you don’t want to show.
 
@@ -53,6 +56,12 @@ Examples:
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
 
+**image_link (optional)** `new since 6.0.0`
+> (string) Set the link target for the images. The following options are available:
+> * none (default): No link will be set.
+> * self: The link refers to the the image source 
+> * post: The link refers to the related page if this is set for the publication
+
 **anchor (optional)**
 > (integer) If you want to use HTML-Anchor for the Tag-Links (anchor = „1″) or not (anchor=“0″). Default is 1.
 
@@ -79,12 +88,17 @@ initials --> van der Vaart, Ludwig C
 
 **style (optional)**
 > (string) Define the style of your publication list. The possible styles are:
-> * std (default): 4-line-style
-> * simple: 1-line-style
-> * numbered: 1-line-style with numbered publication list, number is ascending
-> * numbered_desc: 1-line-style with numbered publication list, number is descending
-> * std_num: 4-line-style with numbered publication list, number is ascending
-> * std_num_desc: 4-line-style with numbered publication list, number is descending
+> * none (default): 4-line-style
+> * numbered: Numbered publication list, number is ascending
+> * numbered_desc: Numbered publication list, number is descending
+
+**template** (optional) `new since 6.0.0`
+> (string) Set the template key for the publication list. The default is "tp_template_2016".
+
+**title_ref** (optional) `new since 6.0.0`
+> (string) Set which info box is linked whith the publication title. The possible options are:
+> links (default): The info box with the links
+> abstract: The info box with the abstract
 
 **link_style (optional)**
 > (string) The style of publication links. The possible styles are:
@@ -107,8 +121,17 @@ initials --> van der Vaart, Ludwig C
 **show_tags_as (optional)**
 > (string) Defines the style of the tag filter. You can choice between cloud, pulldown or none. Default is cloud.
 
+**show_bibtex** (optional) `new since 6.0.0`
+> (integer) Define if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
+
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
+
+**show_altmetric_donut (optional)** `new since 6.0.0`
+> (integer) Define if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is not available by default.
+
+**show_altmetric_entry (optional)** `new since 6.0.0`
+> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is not available by default.
 
 ## Examples
 A publication list with images:
