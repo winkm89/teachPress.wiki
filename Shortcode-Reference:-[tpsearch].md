@@ -1,5 +1,5 @@
 ## Description
-Use this shortcode, if you want to show a search function for publications in a post or a page.
+Use this shortcode if you want to show a search function for publications in a post or a page.
 
 ## Parameters
 **user (optional)**
@@ -16,6 +16,12 @@ Use this shortcode, if you want to show a search function for publications in a 
 
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
+
+**image_link (optional)** `new since 6.0.0`
+> (string) Set the link target for the images. The following options are available:
+> * none (default): No link will be set.
+> * self: The link refers to the the image source 
+> * post: The link refers to the related page if this is set for the publication
 
 **author_name (optional)**
 > (string) Define the style of the author names. The possible styles are simple, old, last or initials. Default is last.
@@ -39,10 +45,17 @@ initials --> van der Vaart, Ludwig C
 
 **style (optional)**
 > (string) Define the style of your publication list. The possible styles are:
-> * std: 4-line-style
-> * simple: 1-line-style
-> * numbered (default): 1-line-style with numbered publication list, number is ascending
-> * std_num: 4-line-style with numbered publication list, number is ascending
+> * none (default)
+> * numbered: Numbered publication list, number is ascending
+> * numbered_desc: Numbered publication list, number is descending
+
+**template** (optional) `new since 6.0.0`
+> (string) Set the template key for the publication list. The default is "tp_template_orig_s".
+
+**title_ref** (optional) `new since 6.0.0`
+> (string) Set which info box is linked whith the publication title. The possible options are:
+> links (default): The info box with the links
+> abstract: The info box with the abstract
 
 **link_style (optional)**
 > (string) The style of publication links. The possible styles are:
@@ -58,6 +71,9 @@ initials --> van der Vaart, Ludwig C
 
 **order (optional)**
 > (string) Defines the sort order of the publication list. Default is date DESC. Other possible values: title DESC, title ASC, date ASC,…
+
+**show_bibtex** (optional) `new since 6.0.0`
+> (integer) Define if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
 
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
