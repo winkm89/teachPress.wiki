@@ -6,13 +6,16 @@ Shows the enrollemt system in a post or page.
 > (string) The term you want to show. If it is not set, the plugins displays the courses of the current term.
 
 **date_format**
-> (string) This parameter defines the format for dates. Default is d.m.Y. For possible values have a look to the documentation of PHP’s date funciton.
+> (string) This parameter defines the format for dates. Default is "d.m.Y H:i". For possible values have a look to the documentation of PHP’s date funciton.
 
 **order_parent**
-> (string) This parameter defines the order of courses in the first level. Default is type DESC, name.
+> (string) This parameter defines the order of courses in the first level. Default is "type DESC, name".
 
 **order_child**
-> (string) This parameter defines the order of courses in the second level (sub courses). Default is name.
+> (string) This parameter defines the order of courses in the second level (sub courses). Default is "name".
+
+**order_signups** `new since 6.0.0`
+> (string) This parameter defines the order in the "your enrollments" and the "results" tab. Default is "con_id DESC".
 
 ## Examples
 Default:
