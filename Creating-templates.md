@@ -13,7 +13,7 @@ my_template.css
 
 ## The basic structure of the PHP file
 
-A teachPress template is a single PHP class, which implements the interface "tp_publication_template". Thereby the basic structure for all templates is given:
+A teachPress template is a single PHP class, which implements the interface `tp_publication_template`. Thereby the basic structure for all templates is given:
 ```php
 class my_template implements tp_publication_template {
     /**
@@ -50,7 +50,7 @@ class my_template implements tp_publication_template {
 
 ### 1. get_settings()
 
-This function defines some basics for the template. The six array keys are required, but "citation_style" is currently not used. If you need more settings, you can add this to the array. 
+This function defines some basics for the template. The six array keys are required, but `citation_style` is currently not used. If you need more settings, you can add this to the array. 
 
 ```php
 /**
