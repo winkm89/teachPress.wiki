@@ -1,3 +1,29 @@
+**6.0.0 - (30.12.2016)**
+* New: Template system for publication lists added (#26)
+* New: Cite function for publications in the backend (#22)
+* New: Option for dynamic author/editor format detection for bibtex imports added (#15)
+* New: System for replacing BibTeX journal macros added (#46)
+* New: [tpenrollments]: New parameter "order_signups" added
+* New: [tpcloud]: New parameter "year" added (#34)
+* New: [tpcloud, tplist, tpsearch]: New parameter "template" added (#26)
+* New: [tpcloud, tplist, tpsearch]: New parameter "image_link" added (#8)
+* New: [tpcloud, tplist, tpsearch]: New parameter "title_ref" added (#14)
+* New: [tpcloud, tplist, tpsearch]: New parameter "show_bibtex" added (#12)
+* New: [tpcloud, tplist]: Altmetric support added; New parameters: "show_altmetric_donut", "show_altmetric_entry" (#44)
+* New: Colored labels for publication types added (with the new template) (#13)
+* New: Option to mark publications as "forthcoming"
+* New: Altmetric support added (not avaiable by default)
+* Changed: RSS feeds, bibtex feeds, export streams and ajax requests now generated via WordPress APIs (#35)
+* Changed: [tplist, tpcloud]: Parameter "entries_per_page" works now if pagination is disabled (#20)
+* Changed: [tplist, tpcloud, tpsearch]: Default settings for author/editor name parsing changed to initials (#19)
+* Changed: [tplist, tpcloud, tpsearch]: Usage of parameter "style" changed (#26)
+* Changed: [tpcloud]: Show filters (year, type, authors, user) if more than one value is given via parameters (#33)
+* Changed: Style improvements for better support for WordPress 4.4+
+* Bugfix: Fixed the problem with including wp-load.php for generating feeds and exports (#35)
+* Bugfix: Fixed a bug in the tinyMCE plugin which leads to wrong default parameters for [tplist]
+* Bugfix: Fixed a optical sort order problem with assessments
+* Bugfix: Inproceeding renamed to Inproceedings because the singular form doesn't exist
+
 **5.0.20 - (05.11.2016)**
 * New: French translation added (Thanks to Alexandre Touzet)
 
