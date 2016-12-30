@@ -3,7 +3,7 @@ Use this shortcode if you want to show an interactive list of publications with 
 
 ## Parameters
 **user (optional)**
-> (integer) The IDs of the authors their publications you want to show (separated by comma).
+> (integer) The IDs of the WordPress users whose publications you want to show (separated by comma).
 
 **type (optional)**
 > (integer) The publication types for publications you want to show (separated by comma).
