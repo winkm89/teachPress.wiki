@@ -28,3 +28,9 @@ The Altmetric support needs external sources from third party servers. I don't w
 // For activate loading of external sources for Altmetric support:
 define ('TEACHPRESS_ALTMETRIC_SUPPORT',true);
 ```
+
+After that, you can use the shortcode parameters to activate the altmetric support:
+```
+[tpcloud show_altmetric_entry="1" show_altmetric_donut="1" ]
+[tplist show_altmetric_entry="1" show_altmetric_donut="1" ]
+```
