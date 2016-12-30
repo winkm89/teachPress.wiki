@@ -8,6 +8,7 @@ Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or h
 
 ## Technical information
 * [Changelog](https://github.com/winkm89/teachPress/wiki/Changelog)
+* [RSS feeds and data endpoints](https://github.com/winkm89/teachPress/wiki/RSS-feeds-and-data-endpoints)
 * [Supported Constants](https://github.com/winkm89/teachPress/wiki/Supported-Constants)
 * [Supported Publication Types](https://github.com/winkm89/teachPress/wiki/Supported-Publication-Types)
 
