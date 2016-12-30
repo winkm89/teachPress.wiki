@@ -34,3 +34,4 @@ After that, you can use the shortcode parameters to activate the altmetric suppo
 [tpcloud show_altmetric_entry="1" show_altmetric_donut="1" ]
 [tplist show_altmetric_entry="1" show_altmetric_donut="1" ]
 ```
+If a publication has a DOI number, then the "Altmetric" tab should now be visible.
