@@ -1,3 +1,11 @@
+**6.0.2 - (22.01.2017)**
+* Bugfix: UTF-8 to TeX conversion fixed for é/è and É/È (Thanks to Marcel Waldvogel) (#51)
+* Bugfix: Variable initialization fixed for better PHP 7.1 compatibility (Thanks to Marcel Waldvogel) (#50)
+* Bugfix: Enable german translation of "inproceedings" in singular (#49)
+
+**6.0.1 - (14.01.2017)**
+* Bugfix: [tpcloud, tplist, tpsearch]: Fixed a problem which can lead to PHP fatal errors while generating publication lists (#49)
+
 **6.0.0 - (30.12.2016)**
 * New: Template system for publication lists added (#26)
 * New: Cite function for publications in the backend (#22)
