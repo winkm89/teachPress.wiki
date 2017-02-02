@@ -3,9 +3,9 @@
 If you want to use only the course or the publication system of the plugin, so write the following in the wp-config.php file of your WordPress installation:
 ```php
 // For deactivating the course system:
-define ('TEACHPRESS_COURSE_MODULE','disable');
+define ('TEACHPRESS_COURSE_MODULE',false);
 // For deactivating the publication system:
-define ('TEACHPRESS_PUBLICATION_MODULE','disable');
+define ('TEACHPRESS_PUBLICATION_MODULE',false);
 ```
 
 ## How can I change the directory of teachPress templates?
