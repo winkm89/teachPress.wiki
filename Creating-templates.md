@@ -13,7 +13,10 @@ my_template.css
 
 ## The basic structure of the PHP file
 
-A teachPress template is a single PHP class, which implements the interface `tp_publication_template`. Thereby the basic structure for all templates is given:
+A teachPress template is a single PHP class, which implements the interface `tp_publication_template`. Thereby the basic structure for all templates is given: 
+
+**Important: The name of the class must be the same as for the files.** For example: If you have a `my_template.php` and `my_template.css`, you need a `my_template` class.
+
 ```php
 class my_template implements tp_publication_template {
     /**
