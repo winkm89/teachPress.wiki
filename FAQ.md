@@ -21,7 +21,7 @@ define ('TEACHPRESS_TEMPLATE_URL', $tp_upload_dir['baseurl'] . '/teachpress/temp
 
 Don't forget to copy all files from the default directory to the new one! 
 
-*Please note:* Changes in the teachPress.php file doesn't survive a plugin update. So you have to change this after every update or you define the constants in the wp-config.php. But, there is also a problem: wp_upload_dir() is not available in the wp-config.php.So, you have to wite the basic directory path manually.
+**Please note:** Changes in the teachPress.php file doesn't survive a plugin update. So you have to change this after every update or you define the constants in the wp-config.php. But, there is also a problem: wp_upload_dir() is not available in the wp-config.php.So, you have to wite the basic directory path manually.
 
 ## Why is Altmetric support not available by default and how I can change that?
 
