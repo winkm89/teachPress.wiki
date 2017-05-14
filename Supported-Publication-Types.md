@@ -81,6 +81,12 @@ Here is a list of all publication types which are supported by teachPress. Pleas
 <td>editor, organization, year, urldate, note</td>
 </tr>
 <tr>
+<td><strong>patents</strong></td>
+<td>patents</td>
+<td>author, title</td>
+<td>number, address, year, note</td>
+</tr>
+<tr>
 <td><strong>periodical</strong></td>
 <td>periodical</td>
 <td>editor, title</td>
