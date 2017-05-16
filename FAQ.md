@@ -10,7 +10,7 @@ define ('TEACHPRESS_PUBLICATION_MODULE',false);
 
 ## How can I change the directory of teachPress templates?
 
-If you want to change the directory of teachPress templates, so write the following at the beginning of the "constants" part in the wp-content/plugins/teachpress/teachpress.php file:
+If you want to change the directory of teachPress templates, so write the following at the beginning of the "constants" part in the `wp-content/plugins/teachpress/teachpress.php` file:
 
 ```php
 // For changing the teachPress template directory (moving it to wp-content/uploads/)
@@ -31,7 +31,7 @@ define ('TEACHPRESS_TEMPLATE_URL', 'http://mydomain.com/wordpress/wp-content/upl
 
 ## Why is Altmetric support not available by default and how I can change that?
 
-The Altmetric support needs external sources from third party servers. I don't want that teachPress loads this by default. You can activate the altmetric support if you write the following in the wp-config.php file of your WordPress installation:
+The Altmetric support needs external sources from third party servers. I don't want that teachPress loads this by default. You can activate the altmetric support if you write the following in the `wp-config.php` file of your WordPress installation:
 ```php
 // For activate loading of external sources for Altmetric support:
 define ('TEACHPRESS_ALTMETRIC_SUPPORT',true);
