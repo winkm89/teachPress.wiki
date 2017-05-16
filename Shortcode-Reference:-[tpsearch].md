@@ -12,19 +12,19 @@ Use this shortcode if you want to show a search function for publications in a p
 > (integer) The number of entries per page. Default is 20.
 
 **image (optional)**
-> (string) Set the image position: left, right or bottom. Default is none (No images displaying).
+> (string) Sets the image position to: left, right or bottom. Default is none (No images displaying).
 
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
 
 **image_link (optional)** `new since 6.0.0`
-> (string) Set the link target for the images. The following options are available:
+> (string) Sets the link target for the images. The following options are available:
 > * none (default): No link will be set.
 > * self: The link refers to the the image source 
 > * post: The link refers to the related page if this is set for the publication
 
 **author_name (optional)**
-> (string) Define the style of the author names. The possible styles are simple, old, last or initials. Default is last.
+> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
 
 ```
 Examples: If you have the name: Ludwig C. van der Vaart
@@ -41,19 +41,30 @@ initials --> van der Vaart, Ludwig C
 ```
 
 **editor_name (optional)**
-> (string) Define the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+
+**author_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different authors of a publication. The default is ";".
+
+```
+Example:
+[tpsearch author_separator="," editor_separator=","]
+```
+
+**editor_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different editors of a publication. The default is ";".
 
 **style (optional)**
-> (string) Define the style of your publication list. The possible styles are:
+> (string) Defines the style of your publication list. The possible styles are:
 > * none (default)
 > * numbered: Numbered publication list, number is ascending
 > * numbered_desc: Numbered publication list, number is descending
 
 **template** (optional) `new since 6.0.0`
-> (string) Set the template key for the publication list. The default is "tp_template_orig_s".
+> (string) Sets the template key for the publication list. The default is "tp_template_orig_s".
 
 **title_ref** (optional) `new since 6.0.0`
-> (string) Set which info box is linked whith the publication title. The possible options are:
+> (string) Sets which info box is linked whith the publication title. The possible options are:
 > links (default): The info box with the links
 > abstract: The info box with the abstract
 
@@ -64,7 +75,7 @@ initials --> van der Vaart, Ludwig C
 > * direct: The title of the publication opens the first link. All links are visible in the info box.
 
 **as_filter (optional)**
-> (string) Set this parameter to true if you want to show all publications by default. Default is false.
+> (string) Set this parameter to true, if you want to show all publications by default. Default is false.
 
 **date_format (optional)**
 > (string) This parameter defines the format for dates and is used for some publication types (presentation,online). Default is d.m.Y. For possible values have a look to the documentation of PHP’s date funciton.
