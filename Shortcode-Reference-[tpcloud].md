@@ -51,13 +51,13 @@ Examples:
 > (string) This parameter is similar to hide_tags but has an influence on publications. If exclude_tags is defined hide_tags will be ignored.
 
 **image (optional)**
-> (string) Set the image position: left, right or bottom. Default is none (No images displaying).
+> (string) Sets the image position: left, right or bottom. Default is none (No images displaying).
 
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
 
 **image_link (optional)** `new since 6.0.0`
-> (string) Set the link target for the images. The following options are available:
+> (string) Sets the link target for the images. The following options are available:
 > * none (default): No link will be set.
 > * self: The link refers to the the image source 
 > * post: The link refers to the related page if this is set for the publication
@@ -66,7 +66,7 @@ Examples:
 > (integer) If you want to use HTML-Anchor for the Tag-Links (anchor = „1″) or not (anchor=“0″). Default is 1.
 
 **author_name (optional)**
-> (string) Define the style of the author names. The possible styles are simple, old, last or initials. Default is last.
+> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
 
 ```
 Examples:
@@ -84,19 +84,30 @@ initials --> van der Vaart, Ludwig C
 ```
 
 **editor_name (optional)**
-> (string) Define the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+
+**author_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different authors of a publication. The default is ";".
+
+```
+Example:
+[tpcloud author_separator="," editor_separator=","]
+```
+
+**editor_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different editors of a publication. The default is ";".
 
 **style (optional)**
-> (string) Define the style of your publication list. The possible styles are:
+> (string) Defines the style of your publication list. The possible styles are:
 > * none (default)
 > * numbered: Numbered publication list, number is ascending
 > * numbered_desc: Numbered publication list, number is descending
 
 **template** (optional) `new since 6.0.0`
-> (string) Set the template key for the publication list. The default is "tp_template_2016".
+> (string) Sets the template key for the publication list. The default is "tp_template_2016".
 
 **title_ref** (optional) `new since 6.0.0`
-> (string) Set which info box is linked whith the publication title. The possible options are:
+> (string) Sets, which info box is linked whith the publication title. The possible options are:
 > links (default): The info box with the links
 > abstract: The info box with the abstract
 
@@ -110,7 +121,7 @@ initials --> van der Vaart, Ludwig C
 > (string) This parameter defines the format for dates and is used for some publication types (presentation,online). Default is d.m.Y. For possible values have a look to the documentation of PHP's [date function](http://www.php.net/manual/en/function.date.php).
 
 **pagination (optional)**
-> (integer) Activate pagination (1) or not (0). Default is 1.
+> (integer) Activates pagination (1) or not (0). Default is 1.
 
 **entries_per_page (optional)**
 > (integer) Number of publications per page (pagination must be set to 1). Default is 30.
@@ -122,16 +133,16 @@ initials --> van der Vaart, Ludwig C
 > (string) Defines the style of the tag filter. You can choice between cloud, pulldown or none. Default is cloud.
 
 **show_bibtex** (optional) `new since 6.0.0`
-> (integer) Define if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
+> (integer) Define, if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
 
 **container_suffix (optional)**
-> (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
+> (string) A suffix, which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
 **show_altmetric_donut (optional)** `new since 6.0.0`
-> (integer) Define if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
+> (integer) Define, if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
 
 **show_altmetric_entry (optional)** `new since 6.0.0`
-> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
+> (integer) Define, if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
 
 ## Examples
 A publication list with images:
