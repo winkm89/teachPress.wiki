@@ -48,7 +48,7 @@ Examples:
 > Please note, that if you set headline=“2″, the order parameter will be ignored.
 
 **image (optional)**
-> (string) Set the image position: left, right or bottom. Default is none (No images displaying).
+> (string) Sets the image position to: left, right or bottom. Default is none (No images displaying).
 
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
@@ -60,7 +60,7 @@ Examples:
 > * post: The link refers to the related page if this is set for the publication
 
 **author_name (optional)**
-> (string) Define the style of the author names. The possible styles are simple, old, last or initials. Default is last.
+> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
 
 ```
 Examples: If you have the name: Ludwig C. van der Vaart
@@ -77,19 +77,30 @@ initials --> van der Vaart, Ludwig C
 ```
 
 **editor_name (optional)**
-> (string) Define the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+
+**author_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different authors of a publication. The default is ";".
+
+```
+Example:
+[tplist author_separator="," editor_separator=","]
+```
+
+**editor_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different editors of a publication. The default is ";".
 
 **style (optional)**
-> (string) Define the style of your publication list. The possible styles are:
+> (string) Defines the style of your publication list. The possible styles are:
 > * none (default)
 > * numbered: 1-line-style with numbered publication list, number is ascending
 > * numbered_desc: 1-line-style with numbered publication list, number is descending
 
 **template** (optional) `new since 6.0.0`
-> (string) Set the template key for the publication list. The default is "tp_template_2016".
+> (string) Sets the template key for the publication list. The default is "tp_template_2016".
 
 **title_ref** (optional) `new since 6.0.0`
-> (string) Set which info box is linked whith the publication title. The possible options are:
+> (string) Sets which info box is linked whith the publication title. The possible options are:
 > links (default): The info box with the links
 > abstract: The info box with the abstract
 
