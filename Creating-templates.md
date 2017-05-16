@@ -1,6 +1,8 @@
 ## Introduction
 This article is about developing templates for teachPress based publication lists. The templates can be used with the shortcodes [tpcloud](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference-%5Btpcloud%5D), [tplist](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btplist%5D) and [tpsearch](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpsearch%5D). The template support was introduced with teachPress 6.0 to create a better way to customize publication lists without changes on the plugin itself.
 
+**Please note** that changes of the templates or new templates will be overridden with an automatic update. But it's [possible to change the directory for the templates](https://github.com/winkm89/teachPress/wiki/FAQ#how-can-i-change-the-directory-of-teachpress-templates).
+
 ## Anatomy of a template
 templates live in a sub-directory of the teachPress plugin directory (`wp-content/plugins/teachpress/templates/` by default) which [can be moved](https://github.com/winkm89/teachPress/wiki/FAQ#how-can-i-change-the-directory-of-teachpress-templates). teachPress includes three default templates in each new installation. Examine the files carefully to get a better idea of how to build your own templates. 
 
