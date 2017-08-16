@@ -2,9 +2,10 @@ Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or h
 
 # Documentation
 
-## Getting started
+## Getting started and Guides
 * [FAQ](https://github.com/winkm89/teachPress/wiki/FAQ)
 * [Creating templates](https://github.com/winkm89/teachPress/wiki/Creating-templates)
+* [Creating custom labels in publication lists](https://github.com/winkm89/teachPress/wiki/Create-custom-labels-for-publication-lists)
 
 ## Technical information
 * [Changelog](https://github.com/winkm89/teachPress/wiki/Changelog)
