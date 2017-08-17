@@ -100,3 +100,4 @@ Example:
 * 4.3.5: New link style option (link_style=“direct“) added
 * 4.3.11: New parameter „order“ added
 * 5.0.2: New parameter „container_suffix“ added
+* 6.0.4: New parameters "author_separator", "editor_separator" added
