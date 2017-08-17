@@ -1,4 +1,4 @@
-** 6.1.0 - (14.08.2017) **
+**6.1.0 - (14.08.2017)**
 * New: List of imports is now availabe
 * New: Support for returning meta data to get_publications() added (#61)
 * New: [tplist, tpcloud]: New parameter "include_editor_as_author" added (#62)
