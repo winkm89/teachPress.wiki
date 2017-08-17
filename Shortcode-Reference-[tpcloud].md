@@ -17,6 +17,9 @@ Use this shortcode if you want to show an interactive list of publications with 
 **exclude (optional)**
 > (integer) One or more IDs of publications (separate by comma) you don’t want to show.
 
+**include_editor_as_author (optional)** `new since 6.1.0`
+> (integer) Defines if the filter results includes editors as authors (=1) or not (=0), Default is: 1.
+
 **order (optional)**
 > (string) The order clause for publications. Default is date DESC. Possible values: bibtex, title, type, year.
 
@@ -178,3 +181,5 @@ A list of publications with a custom sort order for publication types:
 * 5.0.0: New parameter „show_tags_as“ added; Pagination is active by default
 * 5.0.2: New parameter „container_suffix“ added
 * 5.0.15: New parameter „author“ added
+* 6.0.0: New parameters "year", "template", "image_link", "title_ref", "show_bibtex", "show_altmetric_donut", "show_altmetric_entry" added / Default settings for author/editor name parsing changed to initials / Usage of parameter "style" changed
+* 6.0.4: New parameters "author_separator" and "editor_separator" added
