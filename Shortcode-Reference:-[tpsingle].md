@@ -26,6 +26,17 @@ initials --> van der Vaart, Ludwig C
 **editor_name (optional)**
 > (string) Define the style of the editor names. The possible styles are old, last or initials. Default is old. The usage is similar to author_name.
 
+**author_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different authors of a publication. The default is ";".
+
+```
+Example:
+[tpcloud author_separator="," editor_separator=","]
+```
+
+**editor_separator** (optional) `new since 6.0.4`
+> (string) Sets the separator between different editors of a publication. The default is ";".
+
 **date_format (optional)**
 > (string) This parameter defines the format for dates and is used for some publication types (presentation,online). Default is d.m.Y. For possible values have a look to the documentation of PHP’s date funciton.
 
@@ -52,3 +63,4 @@ With the key parameter:
 * 4.0.0: Parameter date_format added
 * 4.0.3: Parameter key added
 * 4.2.0: Parameters image, image_size, link added
+* 6.0.4: Parameters author_separator, editor separator added
