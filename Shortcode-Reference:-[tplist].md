@@ -20,6 +20,9 @@ Use this shortcode if you want to show a static list of publications without fil
 **include (optional)**
 > (integer) One or more IDs of publications (separated by comma) you want to show.
 
+**include_editor_as_author (optional)** `new since 6.1.0`
+> (integer) Defines if the filter results includes editors as authors (=1) or not (=0), Default is: 1.
+
 **year (optional)**
 > (integer) If you want to display only publications of a determined year. By default all years are visible.
 
@@ -166,8 +169,10 @@ A list of publications with a custom sort order for publication types:
 * 4.2.0: Forth style option (numbered_desc) added
 * 4.2.1: Style options „std_num“ and „std_num_desc“ added
 * 4.3.0: New parameter „sort_list“ added
-* 4.3.3: New headline option (headline=“4″) added
-* 4.3.5: New link style option (link_style=“direct“) added
+* 4.3.3: New headline option (headline="4") added
+* 4.3.5: New link style option (link_style="direct") added
 * 5.0.0: Pagination is active by default
 * 5.0.1: New parameter „author“ added
 * 5.0.2: New parameter „container_suffix“ added
+* 6.0.4: New parameters "author_separator", "editor_separator" added
+* 6.1.0: New parameter "include_editor_as_author" added
