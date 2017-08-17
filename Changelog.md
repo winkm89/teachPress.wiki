@@ -1,3 +1,12 @@
+** 6.1.0 - (14.08.2017) **
+* New: List of imports is now availabe
+* New: Support for returning meta data to get_publications() added (#61)
+* New: [tplist, tpcloud]: New parameter "include_editor_as_author" added (#62)
+* Changed: "Dynamic detection" is now the default option for author/editor detection in the publication import
+* Changed: Foreign key constraints for new installations removed
+* Bugfix: Fixed editor parsing in the publication import
+* Bugfix: Fixed problems with some special chars in the publication import for author/editor names
+
 **6.0.4 - (14.05.2017)**
 * New: Publication type "patent" added (#59)
 * New: [tpcloud, tplist, tpsearch]: New parameters "author_separator" and "editor_separator" added (#58)
