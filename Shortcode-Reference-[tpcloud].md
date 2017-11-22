@@ -17,8 +17,8 @@ Use this shortcode if you want to show an interactive list of publications with 
 **exclude (optional)**
 > (string) One or more IDs of publications (separated by comma) you don’t want to show.
 
-**exclude_tags (optional)** `new since 6.2.0`
-> (string) One or more IDs of tags (separated by comma) you don’t want to show.
+**exclude_types (optional)** `new since 6.2.0`
+> (string) Names of the publication types you want to exclude (separated by comma).
 
 **include_editor_as_author (optional)** `new since 6.1.0`
 > (integer) Defines if the filter results includes editors as authors (=1) or not (=0), Default is: 1.
