@@ -29,6 +29,9 @@ Use this shortcode if you want to show a static list of publications without fil
 **exclude_tags (optional)** `new since 6.0.0`
 > (string) This parameter is similar to hide_tags but has an influence on publications. If exclude_tags is defined hide_tags will be ignored.
 
+**exclude_types (optional)** `new since 6.2.0`
+> (string) Names of the publication types you want to exclude (separated by comma).
+
 **order (optional)**
 > (string) The order clause for publications. Default is date DESC. Possible values: bibtex, title, type, year.
 
