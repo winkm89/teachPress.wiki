@@ -17,9 +17,6 @@ Use this shortcode if you want to show an interactive list of publications with 
 **exclude (optional)**
 > (string) One or more IDs of publications (separated by comma) you don’t want to show.
 
-**exclude_types (optional)** `new since 6.2.0`
-> (string) Names of the publication types you want to exclude (separated by comma).
-
 **include_editor_as_author (optional)** `new since 6.1.0`
 > (integer) Defines if the filter results includes editors as authors (=1) or not (=0), Default is: 1.
 
@@ -55,6 +52,9 @@ Examples:
 
 **exclude_tags (optional)**
 > (string) This parameter is similar to hide_tags but has an influence on publications. If exclude_tags is defined hide_tags will be ignored.
+
+**exclude_types (optional)** `new since 6.2.0`
+> (string) Names of the publication types you want to exclude (separated by comma).
 
 **image (optional)**
 > (string) Sets the image position: left, right or bottom. Default is none (No images displaying).
@@ -186,3 +186,5 @@ A list of publications with a custom sort order for publication types:
 * 5.0.15: New parameter „author“ added
 * 6.0.0: New parameters "year", "template", "image_link", "title_ref", "show_bibtex", "show_altmetric_donut", "show_altmetric_entry" added / Default settings for author/editor name parsing changed to initials / Usage of parameter "style" changed
 * 6.0.4: New parameters "author_separator" and "editor_separator" added
+* 6.1.0: New parameter "include_editor_as_author" added
+* 6.2.0: New parameter "exclude_types" added
