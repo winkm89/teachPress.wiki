@@ -36,7 +36,7 @@ Here is a list of all publication types which are supported by teachPress. Pleas
 <td><strong>conference</strong></td>
 <td>conference</td>
 <td>author, title</td>
-<td>booktitle, volume, number, series, organization, publisher, address, year, isbn/issn. note</td>
+<td>booktitle, volume, number, series, organization, publisher, address, year, isbn/issn, note</td>
 </tr>
 <tr>
 <td><strong>inbook</strong></td>
@@ -121,6 +121,12 @@ Here is a list of all publication types which are supported by teachPress. Pleas
 <td>unpublished</td>
 <td>author, title</td>
 <td>year, isbn/issn, note</td>
+</tr>
+<tr>
+<td><strong>workshop</strong></td>
+<td>workshop</td>
+<td>author, title</td>
+<td>booktitle, volume, number, series, organization, publisher, address, year, isbn/issn, note</td>
 </tr>
 </tbody>
 </table>
