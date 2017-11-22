@@ -26,6 +26,13 @@ The following table contains all constants which were used by teachPress. You ca
 <td>Defines if the course module of teachPress is active</td>
 </tr>
 <tr>
+<td>TEACHPRESS_DOI_RESOLVER</td>
+<td>6.2.0</td>
+<td>https://dx.doi.org/</td>
+<td>Can overwrite the current DOI resolver URL</td>
+</tr>
+<tr>
+<tr>
 <td>TEACHPRESS_ERROR_REPORTING</td>
 <td>5.0.13</td>
 <td>false</td>
@@ -67,7 +74,6 @@ The following table contains all constants which were used by teachPress. You ca
 <td>240</td>
 <td>Is used for PHP&#8217;s set_time_limit(). The plugin sets this value before an import or export of publications</td>
 </tr>
-<tr>
 <td colspan="4"><strong>Tables</strong></td>
 </tr>
 <tr>
