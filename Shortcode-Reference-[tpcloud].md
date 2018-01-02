@@ -141,6 +141,12 @@ Example:
 **show_bibtex** (optional) `new since 6.0.0`
 > (integer) Define, if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
 
+**show_author_filter** (optional) `new since 6.2.1`
+> (integer) Define, if you want to show the author filter (1) or not (0). Default is 1.
+
+**show_user_filter** (optional) `new since 6.2.1`
+> (integer) Define, if you want to show the user filter (1) or not (0). Default is 1.
+
 **container_suffix (optional)**
 > (string) A suffix, which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
@@ -188,3 +194,4 @@ A list of publications with a custom sort order for publication types:
 * 6.0.4: New parameters "author_separator" and "editor_separator" added
 * 6.1.0: New parameter "include_editor_as_author" added
 * 6.2.0: New parameter "exclude_types" added
+* 6.2.1: New parameters "show_author_filter" and "show_user_filter" added
