@@ -144,6 +144,9 @@ Example:
 **show_author_filter** (optional) `new since 6.2.1`
 > (integer) Define, if you want to show the author filter (1) or not (0). Default is 1.
 
+**show_in_author_filter** (optional) `new since 6.2.2`
+> (string) A list of author IDs (separated by comma). Can be used to manage the list of authors in the author filter. Don't use it, if you use also the **author** parameter.
+
 **show_user_filter** (optional) `new since 6.2.1`
 > (integer) Define, if you want to show the user filter (1) or not (0). Default is 1.
 
