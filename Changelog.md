@@ -1,3 +1,31 @@
+**6.2.2 (04.03.2018)**
+* New: [tpcloud]: New parameter "show_in_author_filter" added (#95)
+* New: Publications import: Added handling for bibtech special chars {\aa}, {\AA},'{\O}','{\o}' (Thanks to Thomas Grah)
+* Bugfix: [tpcloud, tplist]: "exclude_types" parameter doesn't work with more than one value (#94)
+* Bugfix: [tpcloud, tplist, tpsearch] Fix for the numeration of publications (#91)
+
+**6.2.1 - (02.01.2018)**
+* New: [tpcloud]: New parameter "show_author_filter" (#89)
+* New: [tpcloud]: New parameter "show_user_filter" (#90)
+* Changed: Limit number of items in RSS feeds (#86)
+* Changed: Wrap description of publications in RSS feed in CDATA blocks (#87)
+* Bigfix: Fix a compatibility problem with PHP 5.3 or lower (#88, #72)
+
+**6.2.0 - (22.11.2017)**
+* New: Ajax based bibtex key generator (#70)
+* New: [tplist, tpcloud]: New parameter "exclude_types" (#75)
+* New: DOI url resolver is now editable through constant TEACHPRESS_DOI_RESOLVER (#72)
+* New: publication type "workshop" added (#67)
+* New: Add "show_link" option for [tpref] shortcode (experimental feature)
+* Bugfix: DOI included in URL list (Thanks to Sven Mayer) (#73)
+* Bugfix: Infinte loop when using headlines grouped by year and then by type (headline="4") (Thanks to Abel Gómez) (#76)
+* Bugfix: Wrong quote characters cause invalid generation of LaTeX accented letters (Thanks to Abel Gómez) (#77)
+* Bugfix: Enable title links in inline mode if DOI is available (Thanks to Abel Gómez)  (#78)
+* Bugfix: Booktitle column is too small for some publications (#80)
+* Bugfix: Division through zero error in shortcodes.php (#82)
+* Bugfix: Fix substitutions in convert_bibtex_functions (#83)
+* Bugfix: Prevent double encodes in tags (#84)
+
 **6.1.0 - (14.08.2017)**
 * New: List of imports is now availabe
 * New: Support for returning meta data to get_publications() added (#61)
