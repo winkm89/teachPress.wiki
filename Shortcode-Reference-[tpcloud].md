@@ -147,6 +147,9 @@ Example:
 **show_in_author_filter** (optional) `new since 6.2.2`
 > (string) A list of author IDs (separated by comma). Can be used to manage the list of authors in the author filter. Don't use it, if you use also the **author** parameter.
 
+**show_type_filter** (optional) `new since 6.2.3`
+> (integer) Define, if you want to show the publication type filter (1) or not (0). Default is 1.
+
 **show_user_filter** (optional) `new since 6.2.1`
 > (integer) Define, if you want to show the user filter (1) or not (0). Default is 1.
 
@@ -198,3 +201,5 @@ A list of publications with a custom sort order for publication types:
 * 6.1.0: New parameter "include_editor_as_author" added
 * 6.2.0: New parameter "exclude_types" added
 * 6.2.1: New parameters "show_author_filter" and "show_user_filter" added
+* 6.2.2: New parameter "show_in_author_filter" added
+* 6.2.3: New parameter "show_type_filter" added
