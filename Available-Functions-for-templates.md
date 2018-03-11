@@ -1,4 +1,4 @@
-The interface object for templates provides several functions, which can be used within the get_entry() method in templates. These functions are described in the following:  
+The `$interface` object for templates provides several functions, which can be used within the `get_entry()` method in templates. These functions are described in the following:  
 
 ## get_author()
 Returns the authors of a publication
