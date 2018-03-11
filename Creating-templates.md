@@ -132,7 +132,7 @@ This function defines the second level headlines in the publication list. That m
 
 ### 5. get_entry() 
 
-This function is the heart of a template and defines the design of each entry in the publication list. The `$interface` object gives you access to some data and functions, which you can use to create your template.
+This function is the heart of a template and defines the design of each entry in the publication list. The `$interface` object gives you access to some data and [functions](https://github.com/winkm89/teachPress/wiki/Available-Functions-for-templates), which you can use to create your template.
 
 ```php
 /**
