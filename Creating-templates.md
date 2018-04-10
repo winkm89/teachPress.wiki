@@ -4,7 +4,7 @@ This article is about developing templates for teachPress based publication list
 **Please note** that changes of the templates or new templates will be overridden with an automatic update. But it's [possible to change the directory for the templates](https://github.com/winkm89/teachPress/wiki/FAQ#how-can-i-change-the-directory-of-teachpress-templates).
 
 ## Anatomy of a template
-templates live in a sub-directory of the teachPress plugin directory (`wp-content/plugins/teachpress/templates/` by default) which [can be moved](https://github.com/winkm89/teachPress/wiki/FAQ#how-can-i-change-the-directory-of-teachpress-templates). teachPress includes three default templates in each new installation. Examine the files carefully to get a better idea of how to build your own templates. 
+Templates live in a sub-directory of the teachPress plugin directory (`wp-content/plugins/teachpress/templates/` by default) which [can be moved](https://github.com/winkm89/teachPress/wiki/FAQ#how-can-i-change-the-directory-of-teachpress-templates). teachPress includes three default templates in each new installation. Examine the files carefully to get a better idea of how to build your own templates. 
 
 The template directory holds all needed files for the templates. At least you need a PHP file and a CSS file for a new template. For example:
 
