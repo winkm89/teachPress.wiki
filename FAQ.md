@@ -25,8 +25,8 @@ Don't forget to copy all files from the default directory to the new one!
 ```php
 // For changing the teachPress template directory (moving it to wp-content/uploads/)
 // Paths needs to be configured manually
-define ('TEACHPRESS_TEMPLATE_PATH', 'D:\wamp64\www\wordpress/wp-content/uploads/teachpress/templates/');
-define ('TEACHPRESS_TEMPLATE_URL', 'http://mydomain.com/wordpress/wp-content/uploads/teachpress/templates/');
+define ('TEACHPRESS_TEMPLATE_PATH', dirname(__FILE__) . '/wp-content/uploads/teachpress/templates/');
+define ('TEACHPRESS_TEMPLATE_URL', '/wp-content/uploads/teachpress/templates/');
 ```
 
 ## Why is Altmetric support not available by default and how I can change that?
