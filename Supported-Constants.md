@@ -51,6 +51,19 @@ The following table contains all constants which were used by teachPress. You ca
 <td>Defines if foreign key checks are enabled or disabled, while adding database tables</td>
 </tr>
 <tr>
+<td>TEACHPRESS_LOAD_ACADEMICONS</td>
+<td>6.3</td>
+<td>true</td>
+<td>Defines if teachPress loads the academicons font</td>
+</tr>
+<tr>
+<tr>
+<td>TEACHPRESS_LOAD_FONT_AWESOME</td>
+<td>6.3</td>
+<td>true</td>
+<td>Defines if teachPress loads the font awesome fonts</td>
+</tr>
+<tr>
 <td>TEACHPRESS_PUBLICATION_MODULE</td>
 <td>5.0.0</td>
 <td>true</td>
