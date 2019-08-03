@@ -8,6 +8,16 @@ define ('TEACHPRESS_COURSE_MODULE',false);
 define ('TEACHPRESS_PUBLICATION_MODULE',false);
 ```
 
+## How can I prevent loading of Font Awesome or Academicons?
+If your theme already uses Font Awesome fonts o the Academicons font, then you can deactivate the loading in teachPress. 
+Therefore write the following in the wp-config.php file of your WordPress installation:
+```php
+// For deactivating font awesome:
+define ('TEACHPRESS_LOAD_ACADEMICONS',false);
+// For deactivating academicons:
+define ('TEACHPRESS_LOAD_FONT_AWESOME',false);
+```
+
 ## How can I change the directory of teachPress templates?
 
 If you want to change the directory of teachPress templates, so write the following at the beginning of the "constants" part in the `wp-content/plugins/teachpress/teachpress.php` file:
