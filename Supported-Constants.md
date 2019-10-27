@@ -64,6 +64,17 @@ The following table contains all constants which were used by teachPress. You ca
 <td>Defines if teachPress loads the font awesome fonts</td>
 </tr>
 <tr>
+<td>TEACHPRESS_MENU_POSITION</td>
+<td>6.3</td>
+<td>null</td>
+<td>This value defines the position in the admin menu. <br/> 
+Options:<br/>
+<ul>
+<li>null --> position at the end of the default menu</li>
+<li>int [0..99]  --> individual position</li>
+For more see: [WordPress Developer Documentation](https://developer.wordpress.org/reference/functions/add_menu_page/#default-bottom-of-menu-structure)</td>
+</tr>
+<tr>
 <td>TEACHPRESS_PUBLICATION_MODULE</td>
 <td>5.0.0</td>
 <td>true</td>
