@@ -4,9 +4,21 @@ If you want to use only the course or the publication system of the plugin, so w
 ```php
 // For deactivating the course system:
 define ('TEACHPRESS_COURSE_MODULE',false);
+
 // For deactivating the publication system:
 define ('TEACHPRESS_PUBLICATION_MODULE',false);
 ```
+
+## How can I change the position of the teachPress menu entries in the admin area?
+Therefore write one of the following snippets in the wp-config.php file of your WordPress installation.
+```php
+// Example: Set the teachPress menu entries under the comments menu entry
+define('TEACHPRESS_MENU_POSITION', 25);
+
+// Example: Set the teachPress menu entries under the dashboard entry
+define('TEACHPRESS_MENU_POSITION', 2);
+```
+For a list of possible positions, have a look to the [WordPress Developer Documentation](https://developer.wordpress.org/reference/functions/add_menu_page/#default-bottom-of-menu-structure).
 
 ## How can I prevent loading of Font Awesome or Academicons?
 If your theme already uses Font Awesome fonts o the Academicons font, then you can deactivate the loading in teachPress. 
