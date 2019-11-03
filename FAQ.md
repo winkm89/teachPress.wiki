@@ -1,3 +1,17 @@
+## How can I hide the tags, when I use the [tpcloud] shortcode?
+Use the shortcode with the following parameters: `[tp_cloud show_tags_as="none"]`
+
+## How can I add longer course desciptions?
+Write a long course desciption as normal WordPress pages and add this page as related content to the course.
+
+## How can I display images in publication lists?
+An example: 
+`[tplist image="left" image_size="70"]`
+**Important:** You must specify both image parameters.
+
+## How can I protect course documents?
+The plugin saves course documents in your WordPress upload directory under /teachpress/*course_id*. You can add a protection for this directory with a .htaccess file without influence to your normal media files.
+
 ## How can I deactivate parts of the plugin like the course module?
 
 If you want to use only the course or the publication system of the plugin, so write the following in the wp-config.php file of your WordPress installation:
