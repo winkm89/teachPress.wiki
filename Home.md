@@ -1,5 +1,7 @@
 Welcome to the teachPress wiki! teachPress is a plugin for WordPress (3.9.0 or higher) which unites a course management system and a powerful BibTeX compatible publication management. teachPress is optimized for the needs of professorships and research groups. It's published under the terms of GPL.
 
+![teachPress Publication Main Menu](https://mtrv.files.wordpress.com/2009/09/tp60_pub_overview.png)
+
 # Documentation
 
 ## Getting started and Guides
