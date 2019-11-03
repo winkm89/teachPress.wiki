@@ -1,4 +1,4 @@
-# Starting with publications
+## Starting with publications
 After the installation of the plugin you will find a new "Publications" menu in the WordPress admin area.
 
 ![Publication Menu in WordPress](https://mtrv.files.wordpress.com/2019/11/starting_with_tp_pub_001.png)
@@ -49,7 +49,7 @@ teachPress supports a number of options/parameters for each shortcode. For a ful
 [tpcloud show_user_filter="0"]
 ```
 
-# Starting with courses
+## Starting with courses
 The course section works similar to the publication section: Add a course over the backend menu and write one of the shortcodes into a page or post:
 
 For course lists:
