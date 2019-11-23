@@ -34,6 +34,18 @@ teachPress supports a number of options/parameters for each shortcode. For a ful
 ```
 ![Publication list with images](https://mtrv.files.wordpress.com/2016/06/teachpress_51_tplist1.png)
 
+### Numbered Publication list
+```
+[tplist style="numbered_desc" template="teachpress_orig_s"]
+```
+![Publication list with descending numbers](https://mtrv.files.wordpress.com/2019/11/starting_with_tp_006.png)
+
+### Publication list with search field an filters ###
+```
+[tpsearch show_tags_as="pulldown" show_in_author_filter="1" show_user_filter="1" show_type_filter="1" show_author_filter="1" show_search_filter="1" show_year_filter="1"]
+```
+![Publication list with search field an filters](https://mtrv.files.wordpress.com/2019/11/tpsearch_v7.png)
+
 ### Publication list without tags
 ```
 [tpcloud show_tags_as="none"]
@@ -44,7 +56,7 @@ teachPress supports a number of options/parameters for each shortcode. For a ful
 [tpcloud show_tags_as="pulldown"]
 ```
 
-### Publication list without use filter
+### Publication list without user filter
 ```
 [tpcloud show_user_filter="0"]
 ```
