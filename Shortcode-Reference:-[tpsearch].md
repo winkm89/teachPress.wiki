@@ -89,6 +89,21 @@ Example:
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
+**show_tags_as** (optional) `new since 7.0.0`
+> (string) Defines if tags and a pulldown filter for tags are visible (pulldown) or nothing of that (none), default: none
+
+**show_author_filter** (optional) `new since 7.0.0`
+> (integer) Defines if an author filter is visible (1) or not (0), Default: 0
+
+**show_type_filter** (optional) `new since 7.0.0`
+> (integer) Defines if a type filter is visible (1) or not (0), Default: 0
+
+**show_user_filter** (optional) `new since 7.0.0`
+> (integer) Defines if an user filter is visible (1) or not (0), Default: 0
+
+**show_year_filter** (optional) `new since 7.0.0`
+> (integer) Defines if a year filter is visible (1) or not (0), Default: 0
+
 ## Examples
 
 `[tpsearch]`
@@ -101,3 +116,4 @@ Example:
 * 4.3.11: New parameter „order“ added
 * 5.0.2: New parameter „container_suffix“ added
 * 6.0.4: New parameters "author_separator", "editor_separator" added
+* 7.0.0: New parameters "show_tags_as", "show_author_filter", "show_type_filter", "show_user_filter", "show_year_filter" added. Parameter "as_filter" is replaced with "use_as_filter". All parameters of [tpcloud] or [tplist] are also available.
