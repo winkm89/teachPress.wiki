@@ -74,8 +74,8 @@ Example:
 > * images: All links will be direct displayed as little icons behind the publication.
 > * direct: The title of the publication opens the first link. All links are visible in the info box.
 
-**as_filter (optional)**
-> (string) Set this parameter to true, if you want to show all publications by default. Default is false.
+**use_as_filter (optional)**
+> (integer) This parameter defines if all publications are visible by default (1) or not (0). Default is 1.
 
 **date_format (optional)**
 > (string) This parameter defines the format for dates and is used for some publication types (presentation,online). Default is d.m.Y. For possible values have a look to the documentation of PHP’s date funciton.
