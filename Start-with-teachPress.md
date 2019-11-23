@@ -36,7 +36,7 @@ teachPress supports a number of options/parameters for each shortcode. For a ful
 
 ### Numbered Publication list
 ```
-[tplist style="numbered_desc" template="teachpress_orig_s"]
+[tplist style="numbered_desc"]
 ```
 ![Publication list with descending numbers](https://mtrv.files.wordpress.com/2019/11/starting_with_tp_006.png)
 
