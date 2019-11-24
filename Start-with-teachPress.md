@@ -44,8 +44,8 @@ teachPress supports a number of options/parameters for each shortcode. For a ful
 ```
 [tpsearch show_tags_as="pulldown" show_user_filter="1" show_type_filter="1" show_author_filter="1" show_year_filter="1"]
 ```
-![Publication list with search field an filters](https://mtrv.files.wordpress.com/2019/11/tpsearch_v7.png)
 If you want to hide the list of publications by default, you can add the option `use_as_filter="0"`
+![Publication list with search field an filters](https://mtrv.files.wordpress.com/2019/11/tpsearch_v7.png)
 
 ### Publication list without tags
 ```
