@@ -1,3 +1,12 @@
+### 7.0.3 (19.04.2020)
+* Bugfix: Fixed the pagination for [tpsearch] (#128)
+
+### 7.0.2 (04.01.2020)
+* Bugfix: Fixed the visible "Show all" link for [tplist]
+
+### 7.0.1 (02.12.2019)
+* Bugfix: [tpcloud], [tplist], [tpsearch]: Fix multiple missing default parameters
+
 ### 7.0.0 (23.11.2019)
 * New: Extra icons for URL/Files in the publication overview (#118) (Thanks to Sven Mayer)
 * New: Font Awesome Fonts added (#118)
