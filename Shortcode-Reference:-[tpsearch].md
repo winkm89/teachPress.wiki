@@ -17,11 +17,12 @@ Use this shortcode if you want to show a search function for publications in a p
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
 
-**image_link (optional)** `new since 6.0.0`
-> (string) Sets the link target for the images. The following options are available:
+**image_link (optional)** `new since 7.1.0`
+> (string) Sets the global link target for the images. Please note, that the local image target setting of a publication can overwrite the global option. The following options are available:
 > * none (default): No link will be set.
 > * self: The link refers to the the image source 
-> * post: The link refers to the related page if this is set for the publication
+> * rel_page: The link refers to the related page if this is set for the publication
+> * external: The link refers to the external URL if this is set for the publication
 
 **author_name (optional)**
 > (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
@@ -117,3 +118,4 @@ Example:
 * 5.0.2: New parameter „container_suffix“ added
 * 6.0.4: New parameters "author_separator", "editor_separator" added
 * 7.0.0: New parameters "show_tags_as", "show_author_filter", "show_type_filter", "show_user_filter", "show_year_filter" added. Parameter "as_filter" is replaced with "use_as_filter". All parameters of [tpcloud] or [tplist] are also available.
+* 7.1.0: Changed behavior for parameter "image_link"
