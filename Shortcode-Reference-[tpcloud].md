@@ -62,11 +62,12 @@ Examples:
 **image_size (optinal)**
 > (integer) Maximum size of an image in px. Default is 0. Use this only together with the „image“-parameter.
 
-**image_link (optional)** `new since 6.0.0`
-> (string) Sets the link target for the images. The following options are available:
+**image_link (optional)** `new since 7.1.0`
+> (string) Sets the global link target for the images. Please note, that the local image target setting of a publication can overwrite the global option. The following options are available:
 > * none (default): No link will be set.
 > * self: The link refers to the the image source 
-> * post: The link refers to the related page if this is set for the publication
+> * rel_page: The link refers to the related page if this is set for the publication
+> * external: The link refers to the external URL if this is set for the publication
 
 **anchor (optional)**
 > (integer) If you want to use HTML-Anchor for the Tag-Links (anchor = „1″) or not (anchor=“0″). Default is 1.
