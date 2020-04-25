@@ -204,3 +204,4 @@ A list of publications with a custom sort order for publication types:
 * 6.2.1: New parameters "show_author_filter" and "show_user_filter" added
 * 6.2.2: New parameter "show_in_author_filter" added
 * 6.2.3: New parameter "show_type_filter" added
+* 7.1.0: Changed behavior for parameter "image_link"
