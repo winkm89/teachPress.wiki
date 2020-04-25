@@ -181,3 +181,4 @@ A list of publications with a custom sort order for publication types:
 * 6.0.4: New parameters "author_separator", "editor_separator" added
 * 6.1.0: New parameter "include_editor_as_author" added
 * 6.2.0: New parameter "exclude_types" added
+* 7.1.0: Behavior of parameter "image_links" changed 
