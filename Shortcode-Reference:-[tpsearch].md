@@ -8,8 +8,11 @@ Use this shortcode if you want to show a search function for publications in a p
 **tag (optional)**
 > (integer) The IDs of the tags you want to include into the search area (separated by comma).
 
+**pagination (optional)**
+> (integer) Activates pagination (1) or not (0). Default is 1.
+
 **entries_per_page (optional)**
-> (integer) The number of entries per page. Default is 20.
+> (integer) The number of entries per page. Default is 20. Don't set entries_per_page to "0", use pagination="0" instead.
 
 **image (optional)**
 > (string) Sets the image position to: left, right or bottom. Default is none (No images displaying).
