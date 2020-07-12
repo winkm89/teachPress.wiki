@@ -124,7 +124,7 @@ Example:
 > (int) This parameter defines if pagination is activated (1) or not (0). Default is 1.
 
 **entries_per_page (optional)**
-> (int) This parameter defines the number of publications per page. Default is: 30. This will be working only if pagination is set to 1.
+> (int) This parameter defines the number of publications per page. Default is 50. Don't set entries_per_page to "0", use pagination="0" instead.
 
 **sort_list (optional)**
 > (string) A list of publication types (separated by comma) which overwrites the default sort order for headline = 2. Please note, that sort_list is not compatible with the pagination function. If you use sort_order, set pagination=“0″.
