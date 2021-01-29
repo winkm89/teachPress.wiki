@@ -34,5 +34,5 @@ teachPress brings you some powerful shortcodes, which you can use in posts and p
 * [tpenrollments](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpenrollments%5D)
 * [tppost](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btppost%5D)
 
-### Function reference
+## Function reference
 * [tp_publications::get_publications()](https://github.com/winkm89/teachPress/wiki/Function-Reference:-tp_publications::get_publications)
