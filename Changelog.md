@@ -1,3 +1,21 @@
+### 7.1.3 (04.11.2020)
+* Bugfix: Adding image URL no longer working with WordPress 5.5
+
+### 7.1.2 (03.11.2020)
+* Changed: Migrate to newer jQuery versions: Replace jQuery .live() calls with .on()
+
+### 7.1.1 (13.09.2020)
+* Changed: Consider note field in the publication search (#140)
+* Changed: Optimize function tp_frontend_scripts (#138)
+* Changed: [tpsearch]: New style for search button 
+* Bugfix: Filter of tpcloud not working with non-Latin slugs (#134)
+* Bugfix: Publication pages tpsearch author=(1,2,3) only returning 1st author (#142)
+
+### 7.1.0 (25.04.2020)
+* New: image target (none, self, related post, external) and external image target URL can be defined for each publication
+* Changed: [tpcloud, tplist, tpsearch]: Changed behavior for parameter "image_link". Local image target settings in each publication are priorised now
+* Bugfix: Fix link icon padding in template "tp_template_orig_s" and "tp_template_orig"
+
 ### 7.0.3 (19.04.2020)
 * Bugfix: Fixed the pagination for [tpsearch] (#128)
 
