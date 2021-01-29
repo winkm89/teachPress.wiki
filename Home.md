@@ -35,4 +35,5 @@ teachPress brings you some powerful shortcodes, which you can use in posts and p
 * [tppost](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btppost%5D)
 
 ## Function reference
+Since teachpress 4.0 the plugin contains a number of various functions which are useful for using plugin data outside of the standard shortcodes. 
 * [tp_publications::get_publications()](https://github.com/winkm89/teachPress/wiki/Function-Reference:-tp_publications::get_publications)
