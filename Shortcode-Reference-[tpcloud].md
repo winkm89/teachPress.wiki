@@ -73,7 +73,7 @@ Examples:
 > (integer) If you want to use HTML-Anchor for the Tag-Links (anchor = „1″) or not (anchor=“0″). Default is 1.
 
 **author_name (optional)**
-> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
+> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is initials.
 
 ```
 Examples:
@@ -91,7 +91,7 @@ initials --> van der Vaart, Ludwig C
 ```
 
 **editor_name (optional)**
-> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is initials. The usage is similar to author_name.
 
 **author_separator** (optional) `new since 6.0.4`
 > (string) Sets the separator between different authors of a publication. The default is ";".
