@@ -1,3 +1,10 @@
+### 7.1.5 (27.04.2021)
+* Bugfix: Fixed a bug in the unique bibtex key check, which is used if a publication is added by the importer (#101)
+
+### 7.1.4 (27.02.2021)
+* Bugfix: Options for metadata fields not visible (#152)
+* Bugfix: Replace deprecated (PHP 7.4+) syntax in PARSEENTRIES.php (#144) (Thanks to yanus)
+
 ### 7.1.3 (04.11.2020)
 * Bugfix: Adding image URL no longer working with WordPress 5.5
 
