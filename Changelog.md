@@ -1,3 +1,6 @@
+### 7.1.6 (02.05.2021)
+* Changed: Update for french language files (Thanks to Frederic Connes) (#166)
+
 ### 7.1.5 (27.04.2021)
 * Bugfix: Fixed a bug in the unique bibtex key check, which is used if a publication is added by the importer (#101)
 
