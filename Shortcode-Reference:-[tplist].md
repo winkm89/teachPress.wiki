@@ -81,6 +81,8 @@ old --> Vaart, Ludwig C. van der
 last --> van der Vaart, Ludwig
 
 initials --> van der Vaart, Ludwig C
+
+short --> van der Vaart LC
 ```
 
 **editor_name (optional)**
@@ -182,3 +184,4 @@ A list of publications with a custom sort order for publication types:
 * 6.1.0: New parameter "include_editor_as_author" added
 * 6.2.0: New parameter "exclude_types" added
 * 7.1.0: Behavior of parameter "image_links" changed 
+* 8.0.0: "short" option for author/editor names added
