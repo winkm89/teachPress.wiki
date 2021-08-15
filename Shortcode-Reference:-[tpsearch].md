@@ -28,7 +28,7 @@ Use this shortcode if you want to show a search function for publications in a p
 > * external: The link refers to the external URL if this is set for the publication
 
 **author_name (optional)**
-> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is last.
+> (string) Defines the style of the author names. The possible styles are simple, old, last or initials. Default is initials.
 
 ```
 Examples: If you have the name: Ludwig C. van der Vaart
@@ -42,10 +42,12 @@ old --> Vaart, Ludwig C. van der
 last --> van der Vaart, Ludwig
 
 initials --> van der Vaart, Ludwig C
+
+short --> van der Vaart LC
 ```
 
 **editor_name (optional)**
-> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is last. The usage is similar to author_name.
+> (string) Defines the style of the editor names. The possible styles are simple, old, last or initials. Default is initals. The usage is similar to author_name.
 
 **author_separator** (optional) `new since 6.0.4`
 > (string) Sets the separator between different authors of a publication. The default is ";".
@@ -122,3 +124,4 @@ Example:
 * 6.0.4: New parameters "author_separator", "editor_separator" added
 * 7.0.0: New parameters "show_tags_as", "show_author_filter", "show_type_filter", "show_user_filter", "show_year_filter" added. Parameter "as_filter" is replaced with "use_as_filter". All parameters of [tpcloud] or [tplist] are also available.
 * 7.1.0: Changed behavior for parameter "image_link"
+* 8.0.0: "short" option added for author/editor names
