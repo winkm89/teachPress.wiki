@@ -1,3 +1,27 @@
+### 8.0.0 (15.08.2021)
+* New: New default publication template teachPress 2021 added (mobile friendly flexible layout) (#161)
+* New: Flexible publication type registration added (#150)
+* New: Multi value publication filters for the backend added (#148)
+* New: Publication import: Option for direct import over NCBI PubMed API added (#168) (Thanks to Johan Hattne)
+* New: Publication import: Option for ignoring tags added (#101) 
+* New: Publication types added: media (#110), bachelor and diploma thesis (#160)
+* New: DOI-Link to feedlist added (#158)
+* New: [tplist, tpcloud, tpsearch]: author_name option "short" added (#171)
+* New: For custom templates: Add the ability to disable (or customize) currently hardcoded text (#164)
+* New: API: meta_key_search option for TP_Publications::get_publications() added (#169)
+* New: API: bibtex key search option for TP_Publications::get_publications() added (#174)
+* Changed: Update bibtexParse to v2.5 (#147)
+* Changed: Font sizes in publication templates defined in rem
+* Changed: Remove field requirements (tags, bibtex key) for adding publications (#159)
+* Changed: Sort publication types in select menus after their localization name instead of the type key (#162)
+* Changed: Class names follows WordPress Naming Conventions. Example: tp_publication_template is now TP_Publication_Template
+* Changed: For custom templates: get_image() method for publication templates added (and is required for all templates!) (#161)
+* Changed: For custom templates: $interface->get_tag_line() renames to $interface->get_menu_line()
+* Changed: A fix for an old name bug changes "capabilites" to "capabilities" over the whole plugin including database tables
+* Bugfix: Punctation lost after import publications (#145)
+* Bugfix: BibTeX import: Uninitialized string offset: 0 notice if bibtex entries are separated with empty lines (#163)
+* Bugfix: BibTeX import: Undefined index: author notice if the author field is not set (#163)
+
 ### 7.1.6 (02.05.2021)
 * Changed: Update for french language files (Thanks to Frederic Connes) (#166)
 
