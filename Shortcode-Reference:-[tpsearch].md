@@ -95,8 +95,14 @@ Example:
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
-**show_tags_as** (optional) `new since 7.0.0`
-> (string) Defines if tags and a pulldown filter for tags are visible (pulldown) or nothing of that (none), default: none
+**show_tags_as (optional)**
+> (string) Defines the style of the tags or their filter. You can choice between:
+> * cloud - Shows a tag cloud as filter and tags with links under each publication
+> * pulldown - Shows a pulldown as filter and tags with links under each publication
+> * plain - Shows no filter and tags without links under each publication
+> * none - Shows no tags.
+> 
+> Default is none.
 
 **show_author_filter** (optional) `new since 7.0.0`
 > (integer) Defines if an author filter is visible (1) or not (0), Default: 0
