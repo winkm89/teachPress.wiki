@@ -1,3 +1,6 @@
+### 8.0.1 (26.08.2021)
+* New: [tpcloud, tplist, tpsearch]: "plain" option added for "show_tags_as" parameter. This display tags for each publications without links and filter
+
 ### 8.0.0 (15.08.2021)
 * New: New default publication template teachPress 2021 added (mobile friendly flexible layout) (#161)
 * New: Flexible publication type registration added (#150)
