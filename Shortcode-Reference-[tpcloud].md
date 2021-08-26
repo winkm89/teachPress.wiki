@@ -139,7 +139,7 @@ Example:
 > (string) A list of publication types (separated by comma) which overwrites the default sort order for headline = 2. Please note, that sort_list is not compatible with the pagination function. If you use sort_order, set pagination=“0″.
 
 **show_tags_as (optional)**
-> (string) Defines the style of the tag filter. You can choice between cloud, pulldown or none. Default is cloud.
+> (string) Defines the style of the tag filter. You can choice between cloud, pulldown, plain or none. Default is cloud.
 
 **show_bibtex** (optional) `new since 6.0.0`
 > (integer) Define, if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
