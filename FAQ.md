@@ -46,7 +46,7 @@ define ('TEACHPRESS_LOAD_FONT_AWESOME',false);
 
 ## How can I change the directory of teachPress templates?
 
-If you want to change the directory of teachPress templates, so write the following at the beginning of the "constants" part in the `wp-content/plugins/teachpress/teachpress.php` file:
+If you want to change the directory of teachPress templates, so write the following at the beginning of the "Includes" part in the `wp-content/plugins/teachpress/teachpress.php` file:
 
 ```php
 // For changing the teachPress template directory (moving it to wp-content/uploads/)
