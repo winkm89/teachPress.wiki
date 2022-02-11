@@ -1,4 +1,4 @@
-teachPress makes it also possible to use the publications for text references in articles or pages. A combination of the shortcodes [tpcite] and [tpref] makes it possible to use this feature. 
+teachPress makes it also possible to use the publications for text references in articles or pages. A combination of the shortcodes [[tpcite]](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpcite%5D) and [[tpref]](https://github.com/winkm89/teachPress/wiki/Shortcode-Reference:-%5Btpref%5D) makes it possible to use this feature. 
 
 # Example
 
