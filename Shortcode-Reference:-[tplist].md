@@ -150,7 +150,14 @@ Example:
 > (integer) Define if you want to show the altmetric donut (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
 
 **show_altmetric_entry (optional)** `new since 6.0.0`
-> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-support-not-available-by-default-and-how-i-can-change-that).
+> (integer) Define if you want to show the altmetric entry (1) or not (0). Default is 0. Please note that altmetric support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-Dimensions-Badge-and-PlumX-support-not-available-by-default-and-how-i-can-change-that).
+
+**show_dimensions_badge (optional)** `new since 9.0.0`
+> (integer) Define if you want to show the Dimensions Badge (1) or not (0). Default is 0. Please note that Dimensions Badge support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-Dimensions-Badge-and-PlumX-support-not-available-by-default-and-how-i-can-change-that).
+
+**show_plumx_widget (optional)** `new since 9.0.0`
+> (integer) Define if you want to show the PlumX Widget (1) or not (0). Default is 0. Please note that PlumX support is [not available by default](https://github.com/winkm89/teachPress/wiki/FAQ#why-is-altmetric-Dimensions-Badge-and-PlumX-support-not-available-by-default-and-how-i-can-change-that).
+
 
 ## Examples
 A normal list with images:
@@ -194,3 +201,4 @@ A list of publications with a custom sort order for publication types:
 * 6.2.0: New parameter "exclude_types" added
 * 7.1.0: Behavior of parameter "image_links" changed 
 * 8.0.0: "short" option for author/editor names added
+* 9.0.0: New parameters "show_dimensions_badge" and "show_plumx_widget"
