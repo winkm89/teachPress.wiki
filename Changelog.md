@@ -1,3 +1,84 @@
+### 9.0.0 (01.06.2023)
+* Important: This version no longer contains the course module!
+* New: Automatic import over API (i.e. for zotero group bibliographies) (Thanks to fabricebg)
+* New: UI for publication imports improved
+* New: Crossref.org import added (Thanks to Johan Hattne)
+* New: Support for French diacritics in bibtex entries added (Thanks to fabricebg)
+* New: Sort order for backend publication overview can be switched between default, pub_id (ASC, DESC) and title (ASC, DESC)
+* New: Awards field for publications added (Thanks to Sven Mayer)
+* New: Canadian French localization added (Thanks to fabricebg)
+* New: Support for PlumX and Dimension badges in publication lists added
+* New: [tpcloud, tpsearch, tplist] user parameter can now handle user names (login name) (#202)
+* New: [tpcloud, tpsearch, tplist] new parameter "years_between" added
+* New: [tpcloud, tpsearch, tplist] new parameter "tag_name" added (#219)
+* Changed: Removed deprecated methods tp_admin_page_menu(), tp_date_shortcode(), get_tp_course(), get_tp_courses(), get_tp_course_free_places(), tp_is_user_subscribed()
+* Changed: Improved bibtex char conversion
+* Changed: PMIDs for Import over PubMed are now space separated instead of comma separated
+* Changed: course module removed
+* Bugfix: Fixed some navigation bugs in the backend
+
+### 8.1.11 (16.01.2023)
+* Bugfix: Fix possible security issue in course system backend
+
+### 8.1.9 (16.01.2023)
+* Bugfix: Security fix for CVE-2023-22704
+
+### 8.1.8 (08.11.2022)
+* Bugfix: [tpcloud]: pulldown menu for tags doesn't work (#207)
+
+### 8.1.7 (23.08.2022)
+* Bugfix: Fixed Warning: Undefined array key "" (#201)
+
+### 8.1.6 (17.08.2022)
+* New. [tpcloud, tpsearch]: Custom select fields can now be displayed as filters out of the box! Example (field with the ID tp_meta_pub_lang): [tpsearch custom_filter="tp_meta_pub_lang" custom_filter_label="My Label"]
+* New: Flexible position of the search button for pub lists added
+* New: Display error messages why publications could not be imported or added
+
+### 8.1.5 (06.03.2022)
+* Changed: Add comment field to field list in SQL statement
+* Bugfix: Bugfix: Call to a member function get_ref() on null
+* Bugfix: Fix undefined variable warning
+* Bugfix: Add issue as default field for new publication
+
+### 8.1.4 (08.02.2022)
+* Bugfix: Fix a variable declaration to block-scoped in teachpress_pub_showhide()
+
+### 8.1.3 (07.02.2022)
+* New: Accept several tgid as $_GET input for a publication list (#191)
+
+### 8.1.2 (30.01.2022)
+* New: Issue is available as new field for journals
+* Changed: New style of volume/number/issue fields in publication entries. We switch from 8(3) to vol. 8, no. 3
+* Changed: Show date instead of year in publication import if it's available
+* Bugfix: Fix some problems with pagination and losing filter values in the backend publications overview
+* Note: Considering that 99,9% of all users using the publication management only, I've decided to split the course system from the publication management during this year. So teachPress will be a publication management only plugin in future.
+
+### 8.1.1 (23.01.2022)
+* New: Consider annote fields in the bibtex import and save it as comments
+* Changed: Increase max size for bibtex keys from 50 to 100 chars
+* Changed: Larger input fields for series, bibtex_key, crossref
+* Bugfix: Set ROW_FORMAT=DYNAMIC for the tables teachpress_pub, teachpress_author, teachpress_tags during installation to fix installation problems
+
+### 8.1.0 (29.11.2021)
+* New: Bookmarks can be added/deleted to all users without restriction (#181)
+* New: Publication type added: working paper (#184)
+* New: Sort options for show authors screen added
+* New: Occurence = 0 filter for authors and tags screen added
+* Changed: Load plugins language files first instead of files from WP languages directory (#189)
+* Changed: Using slimselect for tag selection in add/edit publication screens
+* Changed: Using slimselect for bookmark selection in add/edit publication screens
+* Changed: Add style info for close buttons to publication templates
+* Changed: Add version info to publication template css
+* Bugfix: Add font-size for abstracts and adjust font-sizes (#177)
+* Bugfix: Fix display issue for bibtex entries in publication lists (#177)
+* Bugfix: Fix escaping of special bibtex characters (#187) (Thanks to Lars Reimann)
+* Bugfix: Add textquoteright and textquoteleft to bibtex conversion (#179)
+* Bugfix: Missing "&" conversion while exporting to bibtex (#186)
+* Bugfix: Fix some missing char conversions for bibtex field values in get_single_publication_bibtex()
+* Bugfix: Fix items per page option in show authors screen (#190)
+* Bugfix: Fix a date detection error in pubmed import
+
+
 ### 8.0.2 (31.08.2021) 
 * Changed: Don't longer use full table select for count queries in TP_Publications::get_publications()
 * Bugfix: year field was not used fo bibtex import if date field was missing
