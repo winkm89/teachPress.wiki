@@ -64,7 +64,9 @@ define( 'TEACHPRESS_TEMPLATE_URL', '/wp-content/uploads/teachpress/templates/' )
 ```
 
 ## Why is Altmetric, Dimensions Badge, and PlumX support not available by default and how I can change that?
-The Altmetric support needs external sources from third party servers. I don't want that teachPress loads this by default. You can activate Altmetric support if you write the following in the `wp-config.php` file of your WordPress installation:
+Using badges from Altmetric, Dimensions and Plumx needs loading external sources from third party servers. This is deactivated by default in teachPress. so decide by yourself, if you want to use that or not. 
+
+You can activate Altmetric support if you write the following in the `wp-config.php` file of your WordPress installation:
 ```php
 // Activate loading of external sources for Altmetric support.
 define( 'TEACHPRESS_ALTMETRIC_SUPPORT', true );
