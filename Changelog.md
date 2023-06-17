@@ -1,3 +1,13 @@
+### 9.0.2 (17.06.2023)
+* Bugifx: [tpcloud] hide_tags and show_tags_as="pulldown" are not working (#230)
+* Bugfix: Changed author format to 'dynamic' in auto-publish (Thanks to fabricebg) (#225)
+* Bugfix: Improved diacritic import (Thanks to fabricebg) (#212)
+
+### 9.0.1 (11.06.2023)
+* Bugfix: Fix Class 'TP_Enrollments' not found error when managing custom met data (#228)
+* Bugfix: Fixed undefined variable warnings if images where used in publication lists
+* Bugfix: Fixed diacritic parsing (Thanks to fabricebg) (#212)
+
 ### 9.0.0 (01.06.2023)
 * Important: This version no longer contains the course module!
 * New: Automatic import over API (i.e. for zotero group bibliographies) (Thanks to fabricebg)
