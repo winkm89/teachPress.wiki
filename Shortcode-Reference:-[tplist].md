@@ -143,6 +143,15 @@ Example:
 **show_bibtex** (optional) `new since 6.0.0`
 > (integer) Define if you want to show the bibtex box under each publication (1) or not (0). Default is 1.
 
+**show_comment** (optional) `new since 9.0.7`
+> (integer) Define, if you want to show the private comment box under each publication (1) or not (0). Default is 0.
+
+**comment_text** (optional) `new since 9.0.7`
+> (string) Sets the text used for the comment link, if shown. Default: 'Comment'.
+
+**comment_tooltip** (optional) `new since 9.0.7`
+> (string) Sets the tooltip text for the comment link, if shown. Default: 'Show comment'.
+
 **container_suffix (optional)**
 > (string) A suffix which can optionally set to modify container IDs in publication lists. It’s not set by default.
 
