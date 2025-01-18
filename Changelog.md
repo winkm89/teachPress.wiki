@@ -1,3 +1,33 @@
+### 9.0.7 (18.01.2025)
+* New: Meta keys search to shortcodes added (Thanks to Juma7C9) (#259)
+* New: [tpcloud, tplist, tpsearch]: Optional private comment box for publication entries (Thanks to Juma7C9) (#257)
+* New: [tpcloud, tplist, tpsearch]: New parameters "show_comment", "comment_text", "comment_tooltip" added 
+* New: Author search by name for API calls added  (Thanks to Juma7C9) (#258)
+* New: BibTeX export option for private comments as annote field added (#263)
+* New: BibTeX export option for chars conversion added (#265)
+* New: Number of publications (ASC or DESC) as sorting options in authors screen added (#264)
+* Bugfix: Fix nonce checks on meta settings page (#254)
+* Bugfix: Fix warning "Deprecated Creation of dynamic property" - PHP 8.2  (Thanks to rgarofalo) (#256)
+* Bugfix: [tpsingle, tpbibtex]: Fix PHP errors if there is no publication to display
+* Bugfix: Fix possible usage of missing objects in crossref import
+
+### 9.0.6 (28.11.2023)
+* New: Added OSF logo to the links (Thanks to Sven Mayer)
+* Bugfix: Fixes another CSRF vulnerability in tp settings dialog (Thanks to LVT-tholv2k for reporting)
+
+### 9.0.5 (26.11.2023)
+* Bugfix: Fixed a Cross Site Request Forgery (CSRF) vulnerability in [tp_bibtex] shortcode (Thanks to LVT-tholv2k for reporting)
+* Bugfix: Fixed Cross Site Request Forgery (CSRF) vulnerabilities in teachPress admin screens (Thanks to LVT-tholv2k for reporting)
+* Bugfix: Return proper string value in filter hook handler. (Thanks to Tobias Bäthge) (#242)
+
+### 9.0.4 (24.07.2023) 
+* Changed: Introduce using of target=blank for edit publication links; Unused parameters from edit links removed
+
+### 9.0.3 (21.06.2023)
+* New: [tpcite],[tpref] Citations with the same key can be grouped, which means a bibtex-like citation with one unique id = one ref instead of one cite = one ref will be generated (#226, #233) (Thanks to Samuel Thiriot)
+* Bugfix: Fixed a french translation (Thanks to Samuel Thiriot)
+* Bugfix: Fixed a security vulnerability in ajax callbacks (Thanks for reporting to Le Ngoc Anh)
+
 ### 9.0.2 (17.06.2023)
 * Bugifx: [tpcloud] hide_tags and show_tags_as="pulldown" are not working (#230)
 * Bugfix: Changed author format to 'dynamic' in auto-publish (Thanks to fabricebg) (#225)
